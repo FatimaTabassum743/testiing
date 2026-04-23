@@ -1,0 +1,15 @@
+date,product,region,sales_amount,quantity
+2024-01-01,Laptop,North,50000,2
+2024-01-02,Mobile,South,20000,5
+2024-01-03,Tablet,East,15000,3
+2024-01-04,Laptop,West,55000,2
+2024-01-05,Mobile,North,22000,6
+2024-01-06,Tablet,South,18000,4
+2024-02-01,Laptop,East,60000,3
+2024-02-02,Mobile,West,25000,7
+2024-02-03,Tablet,North,17000,2
+2024-02-04,Laptop,South,52000,2
+2024-03-01,Mobile,East,23000,6
+2024-03-02,Tablet,West,19000,3
+2024-03-03,Laptop,North,65000,4
+2024-03-04,Mobile,South,21000,5
